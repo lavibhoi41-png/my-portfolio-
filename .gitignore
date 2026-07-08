@@ -1,0 +1,10 @@
+# Exclude portable git installation folders
+git/
+PortableGit/
+
+# Exclude IDE configuration and temp files
+.gemini/
+.system_generated/
+*.log
+git-portable.exe
+setup_git.ps1
